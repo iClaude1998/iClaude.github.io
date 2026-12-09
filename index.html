@@ -1,189 +1,285 @@
 <!DOCTYPE html>
-<!-- saved from url=(0020)https://huanlei.xyz/ -->
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-  <title>Yunxiang Liu</title>
-  
-  <meta name="author" content="Yunxiang Liu">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  
-  <link rel="stylesheet" type="text/css" href="./Huan LEI_files/stylesheet.css">
-  <link rel="icon" type="image/png" href="Files\profile.png">
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yunxiang Liu — Academic Homepage</title>
+  <meta name="description" content="Yunxiang Liu, PhD student at Adelaide University working on diffusion model acceleration and generative models for medical imaging.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-subtle: #f7f7f8;
+      --surface: #ffffff;
+      --border: #e4e4e7;
+      --text: #18181b;
+      --text-muted: #71717a;
+      --accent: #2563eb;
+      --accent-light: #eff6ff;
+      --tag-bg: #f0f4ff;
+      --tag-text: #3b55c0;
+      --font-body: 'Inter', system-ui, sans-serif;
+      --font-serif: 'Lora', Georgia, serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0f0f11; --bg-subtle: #18181b; --surface: #1c1c1f; --border: #27272a;
+        --text: #fafafa; --text-muted: #a1a1aa; --accent: #60a5fa; --accent-light: #172040;
+        --tag-bg: #1e2a4a; --tag-text: #93c5fd; color-scheme: dark;
+      }
+    }
+    :root[data-theme="dark"] {
+      --bg: #0f0f11; --bg-subtle: #18181b; --surface: #1c1c1f; --border: #27272a;
+      --text: #fafafa; --text-muted: #a1a1aa; --accent: #60a5fa; --accent-light: #172040;
+      --tag-bg: #1e2a4a; --tag-text: #93c5fd; color-scheme: dark;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); font-size: 15px; line-height: 1.65; color: var(--text); background: var(--bg); min-height: 100vh; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    img { max-width: 100%; display: block; }
+    .wrapper { max-width: 820px; margin: 0 auto; padding: 0 24px; }
+    nav { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--border); padding: 12px 0; }
+    nav .wrapper { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .nav-name { font-weight: 600; font-size: 15px; color: var(--text); text-decoration: none; white-space: nowrap; }
+    .nav-links { display: flex; gap: 20px; list-style: none; flex-wrap: wrap; }
+    .nav-links a { font-size: 14px; color: var(--text-muted); transition: color 0.15s; }
+    .nav-links a:hover { color: var(--accent); text-decoration: none; }
+    .profile { display: flex; gap: 36px; align-items: flex-start; padding: 48px 0 40px; }
+    .profile-photo { width: 140px; height: 140px; border-radius: 50%; flex-shrink: 0; border: 3px solid var(--border); background: linear-gradient(135deg, #c7d2fe 0%, #a5b4fc 100%); display: flex; align-items: center; justify-content: center; font-size: 48px; color: #fff; font-family: var(--font-body); font-weight: 300; overflow: hidden; }
+    .profile-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .profile-info { flex: 1; min-width: 0; }
+    .profile-info h1 { font-family: var(--font-serif); font-size: 26px; font-weight: 600; line-height: 1.2; margin-bottom: 4px; }
+    .profile-affil { font-size: 14px; color: var(--text-muted); margin-bottom: 12px; }
+    .profile-bio { font-size: 14.5px; color: var(--text); line-height: 1.7; margin-bottom: 16px; max-width: 520px; }
+    .profile-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .profile-link { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; color: var(--text-muted); border: 1px solid var(--border); border-radius: 6px; padding: 4px 10px; transition: color 0.15s, border-color 0.15s; }
+    .profile-link:hover { color: var(--accent); border-color: var(--accent); text-decoration: none; }
+    .profile-link svg { width: 14px; height: 14px; flex-shrink: 0; }
+    section { padding: 32px 0; border-top: 1px solid var(--border); }
+    .section-heading { font-family: var(--font-serif); font-size: 19px; font-weight: 600; margin-bottom: 24px; display: flex; align-items: center; gap: 8px; }
+    .pub-list { display: flex; flex-direction: column; gap: 20px; }
+    .pub-item { display: flex; gap: 16px; padding: 18px; border-radius: 10px; background: var(--bg-subtle); border: 1px solid var(--border); transition: border-color 0.15s; }
+    .pub-item:hover { border-color: var(--accent); }
+    .pub-year { font-size: 12px; font-weight: 600; color: var(--text-muted); white-space: nowrap; padding-top: 2px; min-width: 36px; }
+    .pub-body { flex: 1; min-width: 0; }
+    .pub-title { font-weight: 600; font-size: 14.5px; color: var(--text); margin-bottom: 4px; line-height: 1.4; }
+    .pub-title a { color: var(--text); }
+    .pub-title a:hover { color: var(--accent); text-decoration: none; }
+    .pub-authors { font-size: 13.5px; color: var(--text-muted); margin-bottom: 4px; }
+    .pub-authors strong { color: var(--text); font-weight: 500; }
+    .pub-venue { font-size: 13px; color: var(--text-muted); font-style: italic; margin-bottom: 10px; }
+    .pub-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag { font-size: 11.5px; font-weight: 500; padding: 2px 8px; border-radius: 4px; background: var(--tag-bg); color: var(--tag-text); }
+    .tag-venue { background: var(--accent-light); color: var(--accent); font-weight: 600; }
+    .pub-links { display: flex; gap: 10px; margin-top: 10px; }
+    .pub-links a { font-size: 12.5px; color: var(--accent); display: flex; align-items: center; gap: 3px; }
+    .intern-list { display: flex; flex-direction: column; gap: 0; }
+    .intern-item { display: flex; gap: 20px; padding: 20px 0; border-bottom: 1px solid var(--border); }
+    .intern-item:last-child { border-bottom: none; }
+    .intern-logo { width: 44px; height: 44px; border-radius: 10px; background: var(--bg-subtle); border: 1px solid var(--border); flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 20px; overflow: hidden; }
+    .intern-body { flex: 1; min-width: 0; }
+    .intern-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+    .intern-company { font-weight: 600; font-size: 15px; color: var(--text); }
+    .intern-period { font-size: 13px; color: var(--text-muted); white-space: nowrap; flex-shrink: 0; }
+    .intern-role { font-size: 14px; color: var(--text-muted); margin: 2px 0 6px; }
+    .intern-desc { font-size: 13.5px; color: var(--text); line-height: 1.6; }
+    .intern-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+    .intern-tag { font-size: 11.5px; padding: 1px 7px; border-radius: 4px; background: var(--bg-subtle); color: var(--text-muted); border: 1px solid var(--border); }
+    footer { padding: 24px 0 32px; border-top: 1px solid var(--border); text-align: center; font-size: 12.5px; color: var(--text-muted); }
+    .theme-btn { background: none; border: 1px solid var(--border); border-radius: 6px; padding: 4px 8px; cursor: pointer; color: var(--text-muted); font-size: 14px; display: flex; align-items: center; transition: color 0.15s; }
+    .theme-btn:hover { color: var(--accent); border-color: var(--accent); }
+    @media (max-width: 540px) {
+      .profile { flex-direction: column; align-items: center; text-align: center; padding: 32px 0 28px; }
+      .profile-bio { max-width: 100%; }
+      .profile-links { justify-content: center; }
+      .nav-links { gap: 12px; }
+      .pub-item { flex-direction: column; gap: 8px; }
+      .pub-year { min-width: unset; }
+    }
+  </style>
 </head>
-
 <body>
-  <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-    <tr style="padding:0px">
-      <td style="padding:0px">
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr style="padding:0px">
-            <td style="padding:2.5%;width:63%;vertical-align:middle">
-              <p style="text-align:center">
-                <name>Yunxiang Liu</name>
-              </p>
-              <p>I am a second-year master of coursework (Msc) student major in machine learning and computer vision at <a href="https://www.anu.edu.au/"> Australian National University</a>. 
-                I currently have a research project which is fortunate to be supervised by <a href="https://cecc.anu.edu.au/people/nicolo-malagutti"> Dr. Nicolo Malagutti</a>
-                Before that, I have two internships in Sensetime Research and Aiwinn. Even before, I received my bachelor's degree from Civil Aviation University of China in 2020.
-              </p>
-              <p> 
-                My current research interest lies broadly in computer vision and deep learning. 
-                Which covers detection tasks (Object detection, Human object Interation, lane detection), OCR tasks (Table Detection and recognition). 
-                The most recent research projects I have done or ongoing are about Medical Image Analystics and Novel View Synthesis.
-              </p>
-              <p style="text-align:center">
-                <a href="mailto:u7191378.anu.edu.au">Email</a> &nbsp;/&nbsp;               
-                <a href="https://github.com/iClaude1998">Github</a>&nbsp;/&nbsp;
-		<a href="Files\YunxiangLiu.pdf">CV</a> &nbsp;    
-              </p>
-            </td>
-            <td style="padding:2.5%;width:40%;max-width:40%">
-              <a href="Files\profile.png"><img style="width:50%;max-width:50%" alt="profile photo" src="Files\profile.png" class="hoverZoomLink"></a>
-            </td>
-          </tr>
-        </tbody></table>
 
-        			
-        <a name="service"></a><div class="section">
-  
-  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-    <tr>
-        <td style="padding:20px;width:100%;vertical-align:middle">
-          <heading><font size="4">Research and Projects</font></heading>
-        </td>
-    </tr>
-    </tbody>
-  </table>
-  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-    <tr>
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <img src="Files\pipeline.png" alt="prl" width="320">
-      </td>
-      <td width="75%" valign="middle">
-          <papertitle><strong>Master Research Project (Ongoing)</strong></papertitle>
-      
-          <br> Automatic Knee Alignment Analysis Pipeline of Human Knee Joint X-ray images.
-          <p>A two stage algorithm for Preoperative examination of Total knee Arthroplasty (TKA) which locates the mechanical axes of femur and tibia, and measures the hip-knee-ankle angle (HKAA) between them, </p>
-            <ul type="disc">
-              <li> <strong>Supervisor</strong>: <a href="https://cecc.anu.edu.au/people/nicolo-malagutti"> Dr. Nicolo Malagutti</a>. 
-              <li> <strong>Bone Segmentation</strong>: A coarse to fine model structure which predict high resolution mask by adaptive subdivision strategy to save memory. 
-              <li> <strong>Signed Distance supervision</strong>: - A SDF-head, which introduce geometry information for segmentation network.
-              <li> <strong>Postprocessing Algorithm</strong>: A postprocessing Algorithm which measures the HKAA by definition of relate landmarks.
-              <li> <strong>Impact (Currently)</strong>: The mean absolute error of HKA between the algorithm prediction and doctors' record (ground truth) decreases from 0.71 (vanilla U-Net) to 0.55 in 50 test examples.  
-            </ul>
-        </td>
-    </tr>     
-    <tr>
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <img src="Files\Nerf.png" alt="prl" width="320">
-      </td>
-      <td width="75%" valign="middle">
-        <!-- <div style="border:1px solid #CCC"></div>  -->
-        <hr />
-          <papertitle><strong>Generalised Novel View Synthesis</strong></papertitle>
-        <br> A Generalised Novel View Synthesis based on Multi-view stereos.
-        <ul type="disc">
-            <li> <strong>Feature Interpolation Strategy</strong>: For every sample points on rays, interpolates features with nearest depth values.</li>
-            <li> <strong>Opacity Via TSDF</strong>: Get the initial opacities of sample points via Laplacian distribution of TSDF with their nearest depth, and refine them by MLP</li>
-            <li> <strong>Feature Merger</strong>: Only keep the features of the source view with the largest opacity value</li>
-            </ul>
-            <!-- <div style="border:1px solid #CCC"></div>  -->
-            <hr />  
-          </td>
-        </tr>       
-    <tr>
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <img src="Files\8536.png" alt="prl" width="320">
-      </td>
-      <td width="75%" valign="middle">
-        <a href="https://github.com/iClaude1998/COMP8536">
-          <papertitle>HOI Detection</papertitle>
-        </a>          
-        <br> A Human-Object-Interaction detector based on HOI Transformer
-        <ul type="disc">
-            <li> <strong>Adaptive Queries</strong>: A grouping based query block to get adaptive queries for single images for decoding  HOI instances.</li>
-            <li> <strong>Multi-Modal Information</strong>: Fusing queries with the word vectors pretrained from action verbs in training dataset, and a action represent head to predict action embeddings.</li>
-            <li> <strong>Impact</strong>: The mAP shows some degree of increase on Rare examples (The action rarely happened in the dataset) on HICO-DET dataset. <strong>Get High Distinct (90/100)</strong></li>
-            </ul>
-            <a href="https://github.com/iClaude1998/COMP8536">Code</a>
-            <a href="Files\ENGN8536_report.pdf">Report</a>
-          </td>
-        </tr> 
-    <tr>
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <img src="Files\8501-0.png" alt="prl" width="320">
-      </td>
-      <td width="75%" valign="middle">
-        <a href="https://github.com/iClaude1998/ENGN8501_LaneDet">
-          <papertitle>Lane Detection</papertitle>
-        </a>          
-        <br> A Lane detection alogrithm based on Bezier curve modeling
-        <ul type="disc">
-            <li> <strong>Large Kernel Enhanced Attention Module</strong>: A Large Kernel Enhanced Attention module, which is used to aggregate spatial information for the transformer.</li>
-            <li> <strong>Random Lane masking</strong>: A Random Line Masking augmentation module to mimic lane broken.</li>
-            <li> <strong>Impact</strong>: achieves very competitive performances on several benchmarks, i.e. No.4 on the LLAMAS test set and No.1 on the CULane and the TuSimple dataset among all curve-based methods. <strong>Get High Distinct score (82/100)</strong></li>
-            </ul>
-            <a href="https://github.com/iClaude1998/ENGN8501_LaneDet">Code</a>
-            <a href="Files\ENGN8501_report.pdf">Report</a>
-          </td>
-        </tr> 
-        <tr>
-          <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src="Files\sensetime.png" alt="prl" width="320">
-          </td>
-          <td width="75%" valign="middle">
-              <papertitle><strong>Internship in SenseTime Research</strong></papertitle>
-            </a>          
-            <br> A Table recognition Algorithm based on Location Classification
-            <ul type="disc">
-                <li> <strong>Decoding table structure via Position Vector</strong>: Proposing a cell position representation based on 4-dim fourier transform, using it to decode the logical position of each cell.</li>
-                <li> <strong>Multi-task supervision</strong>:Supervising the cell location by cross-Entropy loss and weighted score regression loss</li>
-                <li> <strong>Postprocessing Algorithm</strong>:A postprocessing algorithm which generate the table lines based on model prediction by recursive allignment.</li>
-                <li> <strong>Impact</strong>: The TEDs score of table recognition increase from 94.26% to 95.82%</li>
-                </ul>
-              </td>
-            </tr>                     
-            
-  <!-- <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>  
-  <br>
-  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-    <tr>
-        <td style="padding:20px;width:100%;vertical-align:middle">
-          <heading><font size="4"></font></heading>
-        </td>
-    </tr>
-    </tbody>
-  </table> -->
-  <table></table>
-	<div class="section">
-    <h4> Internships </h4>
-    <ul>
-      <li>Algorithm Researcher in SenseTime Research, working on OCR tasks, Dec 2021 - Jun 2022</li>
-      <li>Algorithm Engineer in Aiwinn, working on indoor pet detection and cars recognition tasks, Jul 2021 - Nov 2021</li>
-
-
+<nav>
+  <div class="wrapper">
+    <a class="nav-name" href="#top">Yunxiang Liu</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#internships">Experience</a></li>
     </ul>
+    <button class="theme-btn" id="themeBtn" title="Toggle dark mode">🌙</button>
   </div>
-					        										
-  </tbody></table>
-    <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-            <td style="padding:0px">     
-              <br>
-              <p style="text-align:center;font-size:small;">
-                Created using the source code from <a style="font-size:small;" href="https://jonbarron.info/">Jon Barron's website</a>
-              </p>
-            </td>
-          </tr>
-        </tbody></table>
-      </td>
-    </tr>
-  </tbody></table>
+</nav>
 
+<div class="wrapper" id="top">
+  <div class="profile">
+    <div class="profile-photo" aria-label="Profile photo">
+      <img src="Files/profile.jpg" alt="Yunxiang Liu">
+    </div>
+    <div class="profile-info">
+      <h1>Yunxiang Liu</h1>
+      <p class="profile-affil">PhD Student · Australian Institute for Machine Learning (AIML) · Adelaide University</p>
+      <div class="profile-links">
+        <a class="profile-link" href="mailto:yunxiang.liu@adelaide.edu.au">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg>
+          Email
+        </a>
+        <a class="profile-link" href="https://scholar.google.com/citations?user=60L9SG0AAAAJ&hl=en" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 100 14 7 7 0 000-14z"/></svg>
+          Google Scholar
+        </a>
+        <a class="profile-link" href="https://github.com/iClaude1998" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          GitHub
+        </a>
+        <a class="profile-link" href="https://linkedin.com/in/yunxiang-liu-42b5aa273" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
 
+<div class="wrapper">
+  <section id="about">
+    <h2 class="section-heading"><span>👤</span> About Me</h2>
+    <p style="font-size:14.5px;line-height:1.8;max-width:680px;">I am a PhD student at the Australian Institute for Machine Learning (AIML), Adelaide University, advised by <a href="https://scholar.google.com/citations?user=57JVdyIAAAAJ&amp;hl=en">AP Johan Verjans</a> and <a href="https://scholar.google.com/citations?user=HvWTE0IAAAAJ&amp;hl=en">Dr Zhibin Liao</a>. My research focuses on diffusion and flow-matching acceleration, and applying generative models to medical imaging.</p>
+    <p style="font-size:14.5px;line-height:1.8;max-width:680px;margin-top:14px;">More specifically, my work explores how the pretrained knowledge of medical vision-language models can guide generative models for medical image analysis so that they generalize better to unseen domains, as well as few-step distillation by trajectory compression.</p>
+    <p style="font-size:14.5px;line-height:1.8;max-width:680px;margin-top:14px;">Before my PhD, I was a research assistant at the Australian National University, where I built an automated pipeline for measuring lower-limb alignment from knee X-rays to support preoperative planning with Canberra Hospital, and a research assistant at Adelaide University working on medical image analysis. Earlier, I was a research intern at SenseTime Research, where I worked on table structure recognition for OCR.</p>
+  </section>
 
-<div class="xl-chrome-ext-bar" id="xl_chrome_ext_{4DB361DE-01F7-4376-B494-639E489D19ED}" style="display: none;">
-      <div class="xl-chrome-ext-bar__logo"></div>
+  <section id="publications">
+    <h2 class="section-heading"><span>📝</span> Publications</h2>
+    <div class="pub-list">
 
-      <a id="xl_chrome_ext_download" href="javascript:;" class="xl-chrome-ext-bar__option">download video</a>
-      <a id="xl_chrome_ext_close" href="javascript:;" class="xl-chrome-ext-bar__close"></a>
-    </div></body></html>
+      <div class="pub-item">
+        <div class="pub-year">2025</div>
+        <div class="pub-body">
+          <div class="pub-title">CA-Seg: An Attribute-Based Medical Image Segmentation Framework for Unified Out-of-Distribution Medical Image Segmentation</div>
+          <div class="pub-authors"><strong>Y Liu</strong>, J Verjans, VMH Phan, Z Liao</div>
+          <div class="pub-venue">Annual Conference on Medical Image Understanding and Analysis (MIUA), 2025</div>
+          <div class="pub-tags">
+            <span class="tag tag-venue">MIUA 2025</span>
+            <span class="tag">Medical Segmentation</span>
+            <span class="tag">OOD</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="pub-item">
+        <div class="pub-year">2024</div>
+        <div class="pub-body">
+          <div class="pub-title">SegReg: Segmenting OARs by Registering MR Images and CT Annotations</div>
+          <div class="pub-authors">Z Zhang, X Qi, B Zhang, B Wu, H Le, B Jeong, Z Liao, <strong>Y Liu</strong>, J Verjans, et al.</div>
+          <div class="pub-venue">IEEE International Symposium on Biomedical Imaging (ISBI), 2024</div>
+          <div class="pub-tags">
+            <span class="tag tag-venue">ISBI 2024</span>
+            <span class="tag">Image Registration</span>
+            <span class="tag">Segmentation</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="pub-item">
+        <div class="pub-year">2024</div>
+        <div class="pub-body">
+          <div class="pub-title">A Landmark-Based Approach for Instability Prediction in Distal Radius Fractures</div>
+          <div class="pub-authors">Y Zhao, Z Liao, <strong>Y Liu</strong>, K Oude Nijhuis, B Barvelink, J Prijs, J Colaris, et al.</div>
+          <div class="pub-venue">IEEE International Symposium on Biomedical Imaging (ISBI), 2024</div>
+          <div class="pub-tags">
+            <span class="tag tag-venue">ISBI 2024</span>
+            <span class="tag">Fracture Prediction</span>
+            <span class="tag">Landmark Detection</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="internships">
+    <h2 class="section-heading"><span>💼</span> Research & Industry Experience</h2>
+    <div class="intern-list">
+
+      <div class="intern-item">
+        <div class="intern-logo">🎓</div>
+        <div class="intern-body">
+          <div class="intern-row">
+            <div class="intern-company">Australian National University</div>
+            <div class="intern-period">Aug 2023 – Mar 2024</div>
+          </div>
+          <div class="intern-role">Research Assistant · Canberra, Australia</div>
+          <div class="intern-desc">Developed an automated hip-knee-ankle (HKA) angle measurement pipeline combining femur and tibia segmentation with post-processing for lower-limb alignment assessment and preoperative planning in knee replacement surgery. Achieved an HKA angle error of 0.707 ± 0.641 and ICC(2) = 0.959 on a dataset provided by Canberra Hospital.</div>
+          <div class="intern-tags">
+            <span class="intern-tag">Medical Image Segmentation</span>
+            <span class="intern-tag">Computer Vision</span>
+            <span class="intern-tag">PyTorch</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="intern-item">
+        <div class="intern-logo">🔬</div>
+        <div class="intern-body">
+          <div class="intern-row">
+            <div class="intern-company">University of Adelaide</div>
+            <div class="intern-period">Jul – Aug 2023</div>
+          </div>
+          <div class="intern-role">Research Assistant · Adelaide, Australia</div>
+          <div class="intern-desc">Worked on medical image analysis research at the Australian Institute for Machine Learning (AIML).</div>
+          <div class="intern-tags">
+            <span class="intern-tag">Medical Imaging</span>
+            <span class="intern-tag">Deep Learning</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="intern-item">
+        <div class="intern-logo">🤖</div>
+        <div class="intern-body">
+          <div class="intern-row">
+            <div class="intern-company">SenseTime Research 商汤科技</div>
+            <div class="intern-period">Dec 2021 – Jun 2022</div>
+          </div>
+          <div class="intern-role">Research Intern · Shenzhen, China</div>
+          <div class="intern-desc">Developed a two-stage table structure recognition pipeline that detects table cells and decodes cell features into row and column indices. Designed bounding-box-aware sinusoidal positional embeddings encoding each cell's coordinates; improved coordinate encoding, multi-task learning, and post-processing to raise TED score from 94.26% to 95.82% (+1.56 pp).</div>
+          <div class="intern-tags">
+            <span class="intern-tag">OCR</span>
+            <span class="intern-tag">Table Recognition</span>
+            <span class="intern-tag">Transformers</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="wrapper">
+    <p>© 2026 Yunxiang Liu · Last updated December 2026</p>
+  </div>
+</footer>
+
+<script>
+  const btn = document.getElementById('themeBtn');
+  const root = document.documentElement;
+  const stored = (() => { try { return localStorage.getItem('theme'); } catch { return null; } })();
+  if (stored) root.setAttribute('data-theme', stored);
+  function updateIcon() { btn.textContent = root.getAttribute('data-theme') === 'dark' ? '☀️' : '🌙'; }
+  updateIcon();
+  btn.addEventListener('click', () => {
+    const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch {}
+    updateIcon();
+  });
+</script>
+</body>
+</html>
