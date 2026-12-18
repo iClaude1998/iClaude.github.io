@@ -61,6 +61,10 @@
     .profile-link svg { width: 14px; height: 14px; flex-shrink: 0; }
     section { padding: 32px 0; border-top: 1px solid var(--border); }
     .section-heading { font-family: var(--font-serif); font-size: 19px; font-weight: 600; margin-bottom: 24px; display: flex; align-items: center; gap: 8px; }
+    #about p { font-size: 14.5px; line-height: 1.8; max-width: 680px; text-wrap: pretty; }
+    #about p + p { margin-top: 14px; }
+    #about strong { font-weight: 600; }
+
     .pub-list { display: flex; flex-direction: column; gap: 20px; }
     .pub-item { display: flex; gap: 16px; padding: 18px; border-radius: 10px; background: var(--bg-subtle); border: 1px solid var(--border); transition: border-color 0.15s; }
     .pub-item:hover { border-color: var(--accent); }
@@ -157,9 +161,18 @@
 <div class="wrapper">
   <section id="about">
     <h2 class="section-heading"><span>👤</span> About Me</h2>
-    <p style="font-size:14.5px;line-height:1.8;max-width:680px;">I am a PhD student at the Australian Institute for Machine Learning (AIML), Adelaide University, advised by <a href="https://scholar.google.com/citations?user=57JVdyIAAAAJ&amp;hl=en">AP Johan Verjans</a> and <a href="https://scholar.google.com/citations?user=HvWTE0IAAAAJ&amp;hl=en">Dr Zhibin Liao</a>. My research focuses on diffusion and flow-matching acceleration, and applying generative models to medical imaging.</p>
-    <p style="font-size:14.5px;line-height:1.8;max-width:680px;margin-top:14px;">More specifically, my work explores how the pretrained knowledge of medical vision-language models can guide generative models for medical image analysis so that they generalize better to unseen domains, as well as few-step distillation by trajectory compression.</p>
-    <p style="font-size:14.5px;line-height:1.8;max-width:680px;margin-top:14px;">Before my PhD, I was a research assistant at the Australian National University, where I built an automated pipeline for measuring lower-limb alignment from knee X-rays to support preoperative planning with Canberra Hospital, and a research assistant at Adelaide University, where I contributed to a landmark-based framework for predicting distal radius fracture instability from X-rays. Earlier, I was a research intern at SenseTime Research, where I worked on table structure recognition for OCR.</p>
+    <p>
+      I am a PhD student at <strong>Adelaide University</strong>’s <strong>Australian Institute for Machine Learning&nbsp;(AIML)</strong>, supervised by <a href="https://scholar.google.com/citations?user=57JVdyIAAAAJ&amp;hl=en">Johan Verjans</a> and <a href="https://scholar.google.com/citations?user=HvWTE0IAAAAJ&amp;hl=en">Zhibin Liao</a>.
+      My research focuses on <strong>efficient generative modeling</strong>. I use trajectory compression and <strong>few-step distillation</strong> to accelerate diffusion and flow matching models.
+      In <strong>medical imaging</strong>, I study how pretrained vision-language models can help generative models generalize to unseen domains.
+    </p>
+    <p>
+      I earned a master’s degree in Machine Learning and Computer Vision from the <strong>Australian National University&nbsp;(ANU)</strong> and a bachelor’s degree in Electronic Information Engineering from the <strong>Civil Aviation University of China&nbsp;(CAUC)</strong>.
+    </p>
+    <p>
+      Before my PhD, I worked as a <strong>Research Assistant</strong> at <strong>ANU</strong> and the <strong>University of Adelaide</strong>, analyzing X-rays for knee surgery planning and fracture assessment.
+      As a <strong>Research Intern</strong> at <strong>SenseTime Research</strong>, I developed methods for table structure recognition in OCR systems.
+    </p>
   </section>
 
   <section id="news">
